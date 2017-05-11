@@ -1,9 +1,27 @@
-Setting up Pi-Box is containing several steps:
-* Updating System
+### Installation of Pi-Box contains several steps:
+* Updating packages
 * Installing apache
 * Installing samba
 * Installing python
 * Installing pip
 * Installing wiringpi
 * Installing git
-* Fetching sources
+* Fetching sources  
+
+### Updating packages
+For fetching info about last packages versions use command `sudo apt-get update`.  
+After that you'll need to run `sudo apt-get upgrade` command for updating already installed packages.  
+
+### Installing apache
+
+### Installing samba
+
+### Installing python
+
+### Installing pip
+
+### Installing wiringpi
+
+### Installing git
+
+### Fetching sources
