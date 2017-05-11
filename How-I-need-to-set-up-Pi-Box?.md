@@ -23,5 +23,7 @@ After that you'll need to run `sudo apt-get upgrade` command for updating alread
 ### Installing wiringpi
 
 ### Installing git
+For fetching project sources we need _git_ to be installed.  
+It can be done by using command `sudo apt-get install git`.
 
 ### Fetching sources
