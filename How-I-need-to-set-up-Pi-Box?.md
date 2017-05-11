@@ -10,7 +10,7 @@
 
 ### Updating packages
 For fetching info about last packages versions use command `sudo apt-get update`.  
-After that you'll need to run `sudo apt-get upgrade` command for updating already installed packages.  
+After that you'll need to run `sudo apt-get upgrade -y` command for updating already installed packages.  
 
 ### Installing apache
 
@@ -24,6 +24,6 @@ After that you'll need to run `sudo apt-get upgrade` command for updating alread
 
 ### Installing git
 For fetching project sources we need _git_ to be installed.  
-It can be done by using command `sudo apt-get install git`.
+It can be done by using command `sudo apt-get install git -y`.
 
 ### Fetching sources
