@@ -1,4 +1,5 @@
 ### Installation of Pi-Box contains several steps:
+* Kernel version downgrade
 * Updating packages
 * Installing apache
 * Installing samba
@@ -7,6 +8,14 @@
 * Installing wiringpi
 * Installing git
 * Fetching sources  
+
+### Kernel version downgrade
+The _wiringPi_ library, that used in this project, can't access GPIO in kernel **4.9.x**, so kernel version must be downgraded.  
+Kernel version can be checked by using `uname -r` command.  
+For doing that we must install _rpi-update_ tool: `sudo apt-get install rpi-update -y`.  
+After that we can downgrade our kernel version to **4.4.x** (in my case the latest version is **4.4.50+**) by using command `sudo rpi-update 52241088c1da59a359110d39c1875cda56496764`.  
+When tool will finish its work, the system must be restarted: `sudo reboot -h`.  
+All versions can be found at the [GitHub repository](https://github.com/Hexxeh/rpi-firmware/commits/master).  
 
 ### Updating packages
 For fetching info about last packages versions use command `sudo apt-get update`.  
