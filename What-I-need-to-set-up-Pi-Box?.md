@@ -27,4 +27,4 @@ For fetching project sources we need _git_ to be installed.
 It can be done by using command `sudo apt-get install git -y`.
 
 ### Fetching sources
-Now project files can be downloaded via _git_ using command `sudo git clone https://github.com/STwilight/Pi-Box /home/Pi-Box`.
+Now project files can be downloaded via _git_ using command `sudo git clone https://github.com/STwilight/Pi-Box /home/pi-box`.
