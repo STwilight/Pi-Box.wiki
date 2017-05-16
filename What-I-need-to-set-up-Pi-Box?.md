@@ -45,4 +45,4 @@ Now project files can be downloaded via _git_ using command `sudo git clone http
 
 ### Links
 [https://github.com/WiringPi/WiringPi-Python](https://github.com/WiringPi/WiringPi-Python)  
-[git://git.drogon.net/wiringPi](git://git.drogon.net/wiringPi)
+[git://git.drogon.net/wiringPi](https://git.drogon.net/?p=wiringPi;a=summary)
