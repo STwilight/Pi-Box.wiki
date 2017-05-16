@@ -42,3 +42,7 @@ It can be done by using command `sudo apt-get install git -y`.
 
 ### Fetching sources
 Now project files can be downloaded via _git_ using command `sudo git clone https://github.com/STwilight/Pi-Box /home/pi-box`.
+
+### Links
+[https://github.com/WiringPi/WiringPi-Python](https://github.com/WiringPi/WiringPi-Python)
+[git://git.drogon.net/wiringPi](git://git.drogon.net/wiringPi)
