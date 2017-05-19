@@ -3,6 +3,7 @@
 * [Installing python](#installing-python)
 * [Installing git](#installing-git)
 * [Installing wiringpi-Python](#installing-wiringpi-python)
+* [Installing websocket server](#installing-websocket-server)  
 * [Fetching sources](#fetching-sources)  
 
 ### Updating packages
@@ -32,6 +33,10 @@ For that we must execute next commands:
 `sudo swig2.0 -python wiringpi.i`  
 `sudo python setup.py install`  
 `cd ..`  
+
+### Installing websocket server
+To serve request from clients we need websocket server, that can be installed, using simple command:  
+`sudo pip install git+https://github.com/dpallot/simple-websocket-server.git`
 
 ### Fetching sources
 Now project files can be downloaded via _git_ using command `sudo git clone https://github.com/STwilight/Pi-Box /home/pi-box`.
