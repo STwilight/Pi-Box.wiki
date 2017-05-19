@@ -3,7 +3,8 @@
 * [Installing python](#installing-python)
 * [Installing git](#installing-git)
 * [Installing wiringpi-Python](#installing-wiringpi-python)
-* [Installing websocket server](#installing-websocket-server)  
+* [Installing pip](#installing-pip)  
+* [Installing websocket server](#installing-websocket-server)
 * [Fetching sources](#fetching-sources)  
 
 ### Updating packages
@@ -34,9 +35,14 @@ For that we must execute next commands:
 `sudo python setup.py install`  
 `cd ..`  
 
+### Installing pip
+For ability of Python modules installation we need Python packet manager (_PIP_).  
+It can be added to our system with help of next command: `sudo apt-get install python-pip -y`.  
+
 ### Installing websocket server
-To serve request from clients we need websocket server, that can be installed, using simple command:  
+To serve requests from clients we need websocket server, that can be installed, using simple command:  
 `sudo pip install git+https://github.com/dpallot/simple-websocket-server.git`
 
 ### Fetching sources
-Now project files can be downloaded via _git_ using command `sudo git clone https://github.com/STwilight/Pi-Box /home/pi-box`.
+Now project files can be downloaded via _git_ using command:  
+`sudo git clone https://github.com/STwilight/Pi-Box /home/pi-box`.
