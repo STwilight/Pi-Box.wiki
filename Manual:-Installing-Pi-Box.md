@@ -24,7 +24,19 @@ It can be done by using command `sudo apt-get install git -y`.
 
 ### Installing wiringpi-Python
 After all we can begin an installation of _wiringPi-Python_ library.  
-For that we must execute next commands:     
+For that we must execute next commands:  
+`sudo wget -O wiringpi-python.zip https://github.com/WiringPi/WiringPi-Python/archive/91b71d701f7b1b56d7e25a7d21a351e104abfb8f.zip
+sudo unzip wiringpi-python.zip
+sudo mv WiringPi-Python-91b71d701f7b1b56d7e25a7d21a351e104abfb8f wiringpi-python
+cd wiringpi-python
+sudo git clone git://git.drogon.net/wiringPi WiringPi
+cd WiringPi
+sudo ./build
+sudo apt-get install python-dev python-setuptools swig -y
+cd ..
+sudo swig2.0 -python wiringpi.i
+sudo python setup.py install
+`
 
 ### Fetching sources
 Now project files can be downloaded via _git_ using command `sudo git clone https://github.com/STwilight/Pi-Box /home/pi-box`.  
