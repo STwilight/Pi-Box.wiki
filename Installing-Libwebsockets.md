@@ -1,12 +1,12 @@
 This project needs _[Libwebsockets](https://github.com/warmcat/libwebsockets)_ library to be installed for secure connections establishing via WebSocket.  
 
 ### Installation of Libwebsockets library contains several steps:
-* [Building and installing OpenSSL Library](#building-and-installing-openssl-library)
+* [Building and installing OpenSSL library](#building-and-installing-openssl-library)
 * [Making symlinks for OpenSSL](#making-symlinks-for-openssl)
 * [Installing CMake](#installing-cmake)
-* [Building and installing Libwebsockets Library](#building-and-installing-libwebsockets-library) 
+* [Building and installing Libwebsockets library](#building-and-installing-libwebsockets-library) 
 
-### Building and installing OpenSSL Library
+### Building and installing OpenSSL library
 We will build and install _[OpenSSL](https://www.openssl.org/)_ from sources.  
 For this we need to fetch latest source code from the official [site](https://www.openssl.org/source/).  
 In this example I used source code of _[1.1.0f](https://www.openssl.org/source/openssl-1.1.0f.tar.gz)_ version.  
@@ -26,8 +26,10 @@ Library's installation script does not making any symlinks, so we need to create
 `sudo ln -s /usr/local/openssl/lib/libssl.so.1.1 /lib/libssl.so.1.1`  
 `sudo ln -s /usr/local/openssl/lib/libcrypto.so.1.1 /lib/libcrypto.so.1.1`  
 
-After that we can check OpenSSL version by running command: `/usr/local/openssl/bin/openssl version`.  
+After that we can check library version by running command: `/usr/local/openssl/bin/openssl version`.  
 
 ### Installing CMake
+We need a _[CMake](https://cmake.org/download/)_ of version 2.8 or greater for Libwebsockets library compilation.  
+It can be simply installed via `sudo apt-get install cmake -y` command.
 
-### Building and installing Libwebsockets Library
+### Building and installing Libwebsockets library
