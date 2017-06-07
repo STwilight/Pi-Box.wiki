@@ -18,7 +18,7 @@ Let's get archive with sources:
 After that we need to untar fetched archive:  `sudo tar -xvzf openssl-1.1.0f.tar.gz`.  
 And go to the containing folder:  `cd openssl-1.1.0f`.  
 
-Now we need to configure OpenSSL building options:  
+Now we need to configure _OpenSSL_ building options:  
 `sudo ./config --prefix=/usr/local/openssl --openssldir=/usr/local/openssl`.  
 
 When configuration process will be finished, we can run building via `sudo make` command.  
@@ -38,7 +38,7 @@ We need a _[CMake](https://cmake.org/download/)_ of version 2.8 or greater for L
 It can be simply installed via `sudo apt-get install cmake -y` command.
 
 ### Building and installing Libwebsockets library
-Libwebsockets sources are available from official [repository](https://github.com/warmcat/libwebsockets) and we can fetch them:  
+_Libwebsockets_ sources are available from official [repository](https://github.com/warmcat/libwebsockets) and we can fetch them:  
 `sudo git clone https://github.com/warmcat/libwebsockets.git /home/libwebsockets`  
 
 After that we have to enter source codes directory and create there '_build_' directory:  
