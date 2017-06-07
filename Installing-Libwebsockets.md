@@ -11,7 +11,7 @@ We will build and install _[OpenSSL](https://www.openssl.org/)_ from sources.
 For this we need to fetch latest source code from the official [site](https://www.openssl.org/source/).  
 In this example I used source code of _[1.1.0f](https://www.openssl.org/source/openssl-1.1.0f.tar.gz)_ version.  
 
-Let's get archive with source:  
+Let's get archive with sources:  
 `sudo wget https://www.openssl.org/source/openssl-1.1.0f.tar.gz`  
 
 After that we need to untar fetched archive:  `sudo tar -xvzf openssl-1.1.0f.tar.gz`.  
@@ -49,6 +49,6 @@ Than we must enter the folder, that we have created, and start process of genera
 `sudo cmake .. -DOPENSSL_ROOT_DIR=/usr/local/openssl -DOPENSSL_LIBRARIES=/usr/local/openssl`  
 
 Ensure, that you have specified the same path, that was used for _OpenSSL_'s building options configuration.  
-When CMake will finish it work, the library's sources can be built and installed via following commands:  
+When _CMake_ will finish their work, the library's sources can be built and installed via following commands:  
 `sudo make`  
 `sudo make install`  
