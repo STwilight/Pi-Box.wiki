@@ -10,7 +10,10 @@ This project needs _[Libwebsockets](https://github.com/warmcat/libwebsockets)_ l
 We will build and install _[OpenSSL](https://www.openssl.org/)_ from sources.  
 For this we need to fetch latest source code from the official [site](https://www.openssl.org/source/).  
 In this example I used source code of _[1.1.0f](https://www.openssl.org/source/openssl-1.1.0f.tar.gz)_ version.  
-Let's get archive with source: `sudo wget https://www.openssl.org/source/openssl-1.1.0f.tar.gz`  
+
+Let's get archive with source:  
+`sudo wget https://www.openssl.org/source/openssl-1.1.0f.tar.gz`  
+
 After that we need to untar fetched archive:  `sudo tar -xvzf openssl-1.1.0f.tar.gz`.  
 And go to the containing folder:  `cd openssl-1.1.0f`.  
 
