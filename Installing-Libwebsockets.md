@@ -5,6 +5,7 @@ This project needs _[Libwebsockets](https://github.com/warmcat/libwebsockets)_ l
 * [Making symlinks for OpenSSL](#making-symlinks-for-openssl)
 * [Installing CMake](#installing-cmake)
 * [Building and installing Libwebsockets library](#building-and-installing-libwebsockets-library) 
+* [Generating self-signed certificate for testing](#generating-self-signed-certificate-for-testing)
 
 ### Building and installing OpenSSL library
 We will build and install _[OpenSSL](https://www.openssl.org/)_ from sources.  
@@ -52,3 +53,16 @@ Ensure, that you have specified the same path, that was used for _OpenSSL_'s bui
 When _CMake_ will finish their work, the library's sources can be built and installed via following commands:  
 `sudo make`  
 `sudo make install`  
+
+### Generating self-signed certificate for testing
+**Note:** This step is optional and only needed, if you want to run test example of secure WebSocket server.  
+
+For running example of WebSocket secure server, you need to generate the self-signed certificate, that must be located in '_/usr/local/share/libwebsockets-test-server_' folder. It can be done using next commands:  
+`cd /usr/local/share/libwebsockets-test-server`  
+`sudo openssl req -x509 -newkey rsa:4096 -keyout libwebsockets-test-server.key.pem -out libwebsockets-test-server.pem -days 365`  
+
+Then you must follow to the instructions of the _OpenSSL_'s master.  
+When certificate and key was generated, WSS example can be launched by simple command:  
+`sudo libwebsockets-test-server --ssl`  
+
+For more details, please refer to the Libwebsocket's test applications description [article](https://github.com/warmcat/libwebsockets/blob/master/README.test-apps.md).
